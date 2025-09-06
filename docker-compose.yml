@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    container_name: ViewAsGoogle
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./app:/app  # for development (remove in prod)
+    environment:
+      - FLASK_ENV=production
